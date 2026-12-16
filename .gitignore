@@ -1,0 +1,11 @@
+.build/
+*.app/
+.DS_Store
+.env
+.env.*
+*.pem
+*.p12
+*.key
+*.log
+*.mobileprovision
+xcuserdata/
